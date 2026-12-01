@@ -1,68 +1,180 @@
 {
-  "updated": "2026-11-30T11:42:42.957264+00:00",
+  "updated": "2026-12-01T02:16:54.845739+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+      "published": "2026-11-30T23:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "A new legal framework for planet Earth",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "url": "https://phys.org/news/2026-11-legal-framework-planet-earth.html",
+      "published": "2026-11-30T22:00:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
+      "published": "2026-11-30T22:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
+      "published": "2026-11-30T21:30:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
+      "published": "2026-11-30T20:21:57+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
+      "published": "2026-11-30T20:00:10+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Could there be life on icy moons in our solar system like Europa?",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
+      "published": "2026-11-30T20:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+      "published": "2026-11-30T19:31:59+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "I thought I'd missed this Cyber Monday smart telescope deal, but I'm kicking off my astrophotography journey by saving three figures now!",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/i-thought-id-missed-this-cyber-monday-deal-but-im-kicking-off-my-astrophotography-journey-by-saving-three-figures-on-this-smart-telescope",
+      "published": "2026-11-30T19:30:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-games/ace-combat-8-offers-a-grim-warning-about-space-warfare-and-surrendering-our-future-to-corporations",
+      "published": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
+      "published": "2026-11-30T18:30:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
+      "published": "2026-11-30T18:11:28+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Nov. 30, 1954: A 10-pound meteorite crashed through Alabama woman's roof while she was napping on the couch (and hit her!)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-30-2026",
+      "published": "2026-11-30T17:52:12+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
+      "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Are you an astrophotographer looking to go pro? Save $500 with this Cyber Monday Sony mirrorless camera deal",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/astrophotographers-save-500-dollars-cyber-monday-sony-camera-deal",
+      "published": "2026-11-30T16:45:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "published": "2026-11-30T16:16:57+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+      "published": "2026-11-30T16:01:35+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
+      "published": "2026-11-30T15:30:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+      "published": "2026-11-30T15:20:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "ISS astronauts watch the moon melt into Earth | Space photo of the day for Nov. 30, 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
+      "published": "2026-11-30T15:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "url": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
+      "published": "2026-11-30T14:40:08+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Shopping for a space fan this Cyber Monday? This scientifically accurate star projector is the perfect Christmas gift and it’s never been cheaper",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/shopping-for-a-space-fan-this-cyber-monday-this-scientifically-accurate-star-projector-is-the-perfect-christmas-gift-and-its-never-been-cheaper",
+      "published": "2026-11-30T14:35:44+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+      "published": "2026-11-30T13:00:54+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Nearby black holes could disrupt a pulsar's cosmic clock",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "url": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
+      "published": "2026-11-30T13:00:01+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Einstein Telescope could detect the tidal vibrations of neutron stars",
       "source": "Space News - Space, Astronomy, Space Exploration",
       "url": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
       "published": "2026-11-30T11:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
-      "published": "2026-11-30T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Freeze-dried poutine headed for International Space Station",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "url": "https://phys.org/news/2026-11-dried-poutine-international-space-station.html",
-      "published": "2026-11-30T10:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Pakistani and 2 Chinese astronauts return to Earth after China's first space mission with foreigner",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "url": "https://phys.org/news/2026-11-pakistani-chinese-astronauts-earth-china.html",
-      "published": "2026-11-30T10:00:16+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-      "published": "2026-11-30T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Alpenglow Bathes Himalayas in Gold",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-      "published": "2026-11-30T05:01:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
-      "published": "2026-11-29T22:40:57+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "published": "2026-11-29T20:17:39+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
-      "published": "2026-11-29T20:00:00+00:00"
     },
     {
       "category": "UFO & UAP",
@@ -79,123 +191,11 @@
       "published": "2026-11-29T19:17:52+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
-      "published": "2026-11-29T18:30:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A distant galaxy may host two supermassive black holes merging into one",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
-      "published": "2026-11-29T18:20:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
-      "published": "2026-11-29T17:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Tiny black holes could have heated the early universe more quietly than expected",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
-      "published": "2026-11-29T15:30:02+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
-      "published": "2026-11-29T15:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
-      "published": "2026-11-29T14:35:32+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
-      "published": "2026-11-29T14:00:00+00:00"
-    },
-    {
       "category": "Ancient Mysteries",
       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
       "published": "2026-11-29T13:37:04+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
-      "published": "2026-11-29T13:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
-      "published": "2026-11-29T13:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
-      "published": "2026-11-29T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-      "published": "2026-11-29T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-      "published": "2026-11-29T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
-      "published": "2026-11-28T20:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
-      "published": "2026-11-28T17:35:14+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
-      "published": "2026-11-28T15:52:43+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-      "published": "2026-11-28T15:00:00+00:00"
     },
     {
       "category": "UFO & UAP",
