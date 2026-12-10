@@ -1,180 +1,194 @@
 {
-  "updated": "2026-12-09T12:51:16.212259+00:00",
+  "updated": "2026-12-10T04:13:11.378594+00:00",
   "articles": [
     {
       "category": "Space & Cosmos",
-      "title": "Before a star is born: Sniffing out benzonitrile in a prestellar core",
+      "title": "NASA's EXCITE balloon mission ready for Antarctic flight",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-star-born-sniffing-benzonitrile-prestellar.html",
-      "published": "2026-12-09T10:00:30+00:00"
+      "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
+      "published": "2026-12-10T02:20:04+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "title": "Webb survey spots unexpected flares on young worlds and three possible moons",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html",
+      "published": "2026-12-10T01:00:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html",
+      "published": "2026-12-10T00:50:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Rogue moons: The next frontier of habitability?",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
+      "published": "2026-12-10T00:20:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
       "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-      "published": "2026-12-09T05:05:00+00:00"
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+      "published": "2026-12-09T23:16:19+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Hunting for Hidden Fires in the Amazon",
+      "title": "Chandra confirms record-breaking black hole pair",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
+      "published": "2026-12-09T23:00:11+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Europa Clipper snaps Earth images on way to Jupiter's icy moon",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-europa-clipper-snaps-earth-images.html",
+      "published": "2026-12-09T23:00:08+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
+      "published": "2026-12-09T22:37:30+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
       "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "published": "2026-12-09T05:01:00+00:00"
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "published": "2026-12-09T21:58:09+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "title": "Radio telescopes catch plasma clumps colliding in a black hole jet",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html",
+      "published": "2026-12-09T21:40:01+00:00"
+    },
+    {
+      "category": "UFO & UAP",
+      "title": "UFO Disclosure Act Suffers Fourth Consecutive Setback",
+      "source": "Liberation Times",
+      "url": "https://www.liberationtimes.com/home/ufo-disclosure-act-suffers-fourth-consecutive-setback",
+      "published": "2026-12-09T21:37:12+00:00"
+    },
+    {
+      "category": "Government Secrets",
+      "title": "UFO Disclosure Act Suffers Fourth Consecutive Setback",
+      "source": "Liberation Times",
+      "url": "https://www.liberationtimes.com/home/ufo-disclosure-act-suffers-fourth-consecutive-setback",
+      "published": "2026-12-09T21:37:12+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
+      "published": "2026-12-09T21:03:22+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
       "source": "NASA",
-      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "published": "2026-12-09T02:03:37+00:00"
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "published": "2026-12-09T20:41:16+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
-      "published": "2026-12-09T00:40:04+00:00"
+      "title": "SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video",
+      "published": "2026-12-09T20:07:34+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Roman's view of Abell 3128 captures galaxies near and far in a single image",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-roman-view-abell-captures-galaxies.html",
-      "published": "2026-12-09T00:20:03+00:00"
+      "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
+      "published": "2026-12-09T20:00:00+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Roman's first images showcase 'delightful bestiary of galaxies' and more",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-roman-images-showcase-bestiary-galaxies.html",
-      "published": "2026-12-08T23:40:03+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A nuclear-powered Starship mission could bring back pieces of Enceladus in less than 20 years",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-nuclear-powered-starship-mission-pieces.html",
-      "published": "2026-12-08T23:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "In single new image, NASA's Roman captures galaxy in flux",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-image-nasa-roman-captures-galaxy.html",
-      "published": "2026-12-08T23:20:06+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Shooting space junk with lasers from high-altitude balloons",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-space-junk-lasers-high-altitude.html",
-      "published": "2026-12-08T22:10:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
       "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "published": "2026-12-08T22:09:10+00:00"
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "published": "2026-12-09T19:47:42+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "December 2026 Satellite Puzzler",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
       "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-      "published": "2026-12-08T22:08:54+00:00"
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "published": "2026-12-09T19:46:11+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
-      "published": "2026-12-08T22:06:32+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
-      "published": "2026-12-08T21:37:02+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA's Mars rovers close out the year with new milestones",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
-      "published": "2026-12-08T21:30:06+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "From Germany to the Atacama Desert: First medium-sized telescope structures set to embark on their journey to CTAO-South",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-germany-atacama-medium-sized-telescope.html",
-      "published": "2026-12-08T21:10:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
       "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "published": "2026-12-08T21:00:31+00:00"
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "published": "2026-12-09T19:26:45+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
-      "published": "2026-12-08T21:00:00+00:00"
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
+      "published": "2026-12-09T19:00:00+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+      "title": "A Colorful View from the International Space Station",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "published": "2026-12-09T18:50:48+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Magic: The Gathering' and 'Star Wars' will unite for an epic trading card crossover in 2027 (video)",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
-      "published": "2026-12-08T20:30:00+00:00"
+      "url": "https://www.space.com/entertainment/magic-the-gathering-and-star-wars-will-unite-for-an-epic-trading-card-crossover-in-2027-video",
+      "published": "2026-12-09T18:37:46+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "How organic matter may shape the seafloor mineralogy of Saturn's icy moon Enceladus",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+      "published": "2026-12-09T18:14:54+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "How matter moves around a neutron star's powerful magnetic field",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-seafloor-mineralogy-saturn-icy-moon.html",
-      "published": "2026-12-08T20:20:06+00:00"
+      "url": "https://phys.org/news/2026-12-neutron-star-powerful-magnetic-field.html",
+      "published": "2026-12-09T18:00:06+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "published": "2026-12-09T17:33:54+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+      "published": "2026-12-09T17:30:08+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
-      "published": "2026-12-08T20:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "The search for aliens yielded nothing—some blame hostile AI, but evolution provides clues",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html",
-      "published": "2026-12-08T19:30:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
-      "published": "2026-12-08T19:20:24+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Mars was habitable multiple times in its history. Could life still be there?",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
-      "published": "2026-12-08T19:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Any habitable periods on Venus would have been early and short-lived, new models suggest",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-habitable-periods-venus-early-short.html",
-      "published": "2026-12-08T18:10:01+00:00"
+      "url": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+      "published": "2026-12-09T17:00:00+00:00"
     },
     {
       "category": "Ancient Mysteries",
@@ -604,13 +618,6 @@
       "published": "2026-10-15T15:45:13+00:00"
     },
     {
-      "category": "Government Secrets",
-      "title": "Scientists Are Turning to A.I. in an Ambitious New Effort to Resurrect the Dodo from Extinction",
-      "source": "The Debrief",
-      "url": "https://thedebrief.org/scientists-are-turning-to-a-i-in-an-ambitious-new-effort-to-resurrect-the-dodo-from-extinction/",
-      "published": "2026-10-15T15:45:08+00:00"
-    },
-    {
       "category": "UFO & UAP",
       "title": "Scientists Build a Sensor That Can Test Individual Molecules for a Potential Signature of Life",
       "source": "The Debrief",
@@ -693,13 +700,6 @@
       "source": "The Debrief",
       "url": "https://thedebrief.org/pentagon-opens-new-pathway-for-government-insiders-to-disclose-uap-information/",
       "published": "2026-09-16T13:44:31+00:00"
-    },
-    {
-      "category": "UFO & UAP",
-      "title": "Democratic Allies Must Join Forces in the Race for UAP Disclosure",
-      "source": "The Debrief",
-      "url": "https://thedebrief.org/democratic-allies-must-join-forces-in-the-race-for-uap-disclosure/",
-      "published": "2026-09-16T12:40:21+00:00"
     },
     {
       "category": "Bigfoot & Sasquatch",
