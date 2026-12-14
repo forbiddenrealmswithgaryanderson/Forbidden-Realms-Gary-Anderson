@@ -1,12 +1,68 @@
 {
-  "updated": "2026-12-13T08:38:56.825906+00:00",
+  "updated": "2026-12-14T01:00:28.304171+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+      "published": "2026-12-13T22:00:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+      "published": "2026-12-13T22:00:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "published": "2026-12-13T16:59:26+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
+      "published": "2026-12-13T15:32:31+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
+      "published": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+      "published": "2026-12-13T14:40:02+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
+      "published": "2026-12-13T13:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+      "published": "2026-12-13T11:00:00+00:00"
+    },
     {
       "category": "Ancient Mysteries",
       "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "published": "2026-12-13T08:11:11+00:00"
+      "published": "2026-12-13T05:47:04+00:00"
     },
     {
       "category": "Space & Cosmos",
@@ -126,62 +182,6 @@
       "source": "Latest from Space.com",
       "url": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
       "published": "2026-12-11T19:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-      "published": "2026-12-11T18:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Basic Object Motion",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "published": "2026-12-11T17:05:34+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Motion of Free Falling Object",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "published": "2026-12-11T17:04:57+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Free Fall without Air Resistance",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "published": "2026-12-11T17:04:40+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Falling Object with Air Resistance",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "published": "2026-12-11T17:04:24+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Aircraft Motion – Newton’s first law",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "published": "2026-12-11T17:03:30+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Aircraft Translations",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "published": "2026-12-11T17:03:11+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Airplane Parts and Function",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-      "published": "2026-12-11T17:02:03+00:00"
     },
     {
       "category": "UFO & UAP",
