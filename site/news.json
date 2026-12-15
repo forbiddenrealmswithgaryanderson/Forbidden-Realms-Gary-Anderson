@@ -1,6 +1,132 @@
 {
-  "updated": "2026-12-14T15:43:19.507855+00:00",
+  "updated": "2026-12-15T12:43:29.842038+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Europeans to allocate first funds for own space program",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+      "published": "2026-12-15T11:00:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "published": "2026-12-15T11:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
+      "published": "2026-12-15T10:00:03+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Stepping stone to amino acids discovered on Titan",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+      "published": "2026-12-15T09:33:58+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "published": "2026-12-15T05:05:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Many Shades of Lake Magadi",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "published": "2026-12-15T05:01:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "This galaxy has lots of gas but refuses to form stars",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
+      "published": "2026-12-15T03:40:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+      "published": "2026-12-15T01:40:03+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "published": "2026-12-14T21:57:22+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
+      "published": "2026-12-14T20:44:58+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+      "published": "2026-12-14T20:36:19+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html",
+      "published": "2026-12-14T19:40:13+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "published": "2026-12-14T19:08:48+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives",
+      "published": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+      "published": "2026-12-14T18:20:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Could a spacecraft surf its own gravitational waves?",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-spacecraft-surf-gravitational.html",
+      "published": "2026-12-14T18:00:03+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor",
+      "published": "2026-12-14T17:06:23+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Venus may have once been habitable — but for 10 times shorter than we thought",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
+      "published": "2026-12-14T17:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
@@ -17,16 +143,16 @@
     },
     {
       "category": "Space & Cosmos",
-      "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
+      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
+      "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
       "published": "2026-12-14T14:00:00+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+      "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "url": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
       "published": "2026-12-14T14:00:00+00:00"
     },
     {
@@ -58,137 +184,11 @@
       "published": "2026-12-14T10:57:00+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "published": "2026-12-14T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Record Heat in California’s Coastal Waters",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "published": "2026-12-14T05:01:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "SpaceX launches classified Space Force mission from California (video, photos)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-      "published": "2026-12-14T04:25:23+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
-      "published": "2026-12-13T22:00:04+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
-      "published": "2026-12-13T22:00:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "published": "2026-12-13T16:59:26+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
-      "published": "2026-12-13T15:32:31+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-      "published": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-      "published": "2026-12-13T14:40:02+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-      "published": "2026-12-13T13:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-      "published": "2026-12-13T11:00:00+00:00"
-    },
-    {
       "category": "Ancient Mysteries",
       "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
       "published": "2026-12-13T05:47:04+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "published": "2026-12-13T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
-      "published": "2026-12-12T15:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "This autonomous hovering robot could explore lunar lava tubes",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
-      "published": "2026-12-12T14:30:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
-      "published": "2026-12-12T14:28:24+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
-      "published": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
-      "published": "2026-12-12T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "published": "2026-12-12T05:05:00+00:00"
     },
     {
       "category": "UFO & UAP",
