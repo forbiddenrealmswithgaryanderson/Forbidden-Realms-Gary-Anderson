@@ -1,6 +1,111 @@
 {
-  "updated": "2026-12-16T06:36:09.703642+00:00",
+  "updated": "2026-12-16T17:59:40.054034+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "An unexpected radio signal from one of our nearest planet-hosting stars",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
+      "published": "2026-12-16T17:20:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Clearest evidence yet of Milky Way's last 'galactic firework'",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
+      "published": "2026-12-16T17:00:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "published": "2026-12-16T16:45:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "published": "2026-12-16T16:00:54+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+      "published": "2026-12-16T16:00:28+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html",
+      "published": "2026-12-16T16:00:15+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Of 10 Dyson sphere candidates, two still show unexplained infrared signals",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+      "published": "2026-12-16T15:40:08+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026",
+      "published": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "published": "2026-12-16T13:16:11+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "published": "2026-12-16T13:06:22+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+      "published": "2026-12-16T13:00:00+00:00"
+    },
+    {
+      "category": "Ancient Mysteries",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "source": "Archaeology News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "published": "2026-12-16T12:38:32+00:00"
+    },
+    {
+      "category": "Ancient Mysteries",
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "source": "Archaeology News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "published": "2026-12-16T12:15:43+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+      "published": "2026-12-16T11:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
@@ -35,6 +140,13 @@
       "source": "Latest from Space.com",
       "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
       "published": "2026-12-15T22:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Hubble reveals the darker side of star formation",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
+      "published": "2026-12-15T21:40:06+00:00"
     },
     {
       "category": "Space & Cosmos",
@@ -79,55 +191,6 @@
       "published": "2026-12-15T18:00:00+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "The 8 best space and sci-fi games on Nintendo Switch 2",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Great Egret at NASA Kennedy",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-      "published": "2026-12-15T16:32:13+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
-      "published": "2026-12-15T15:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-      "published": "2026-12-15T14:49:30+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Hubble Reveals the Darker Side of Star Formation",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-      "published": "2026-12-15T13:25:33+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
-      "published": "2026-12-15T13:00:04+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
-      "published": "2026-12-15T13:00:00+00:00"
-    },
-    {
       "category": "Ancient Mysteries",
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
       "source": "Archaeology News -- ScienceDaily",
@@ -140,55 +203,6 @@
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
       "published": "2026-12-15T12:27:29+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Europeans allocate first funds for own space program",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-      "published": "2026-12-15T11:00:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Europeans to allocate first funds for own space program",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-      "published": "2026-12-15T11:00:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
-      "published": "2026-12-15T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
-      "published": "2026-12-15T10:00:03+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Stepping stone to amino acids discovered on Titan",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
-      "published": "2026-12-15T09:33:58+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-      "published": "2026-12-15T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Many Shades of Lake Magadi",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "published": "2026-12-15T05:01:00+00:00"
     },
     {
       "category": "Ancient Mysteries",
@@ -406,20 +420,6 @@
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/11/261105085201.htm",
       "published": "2026-11-10T12:16:08+00:00"
-    },
-    {
-      "category": "Ancient Mysteries",
-      "title": "DNA on the Shroud of Turin reveals centuries of hidden secrets",
-      "source": "Archaeology News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261108202703.htm",
-      "published": "2026-11-09T02:48:24+00:00"
-    },
-    {
-      "category": "Ancient Mysteries",
-      "title": "An ancient ocean full of giant predators reveals a surprising twist in evolution",
-      "source": "Archaeology News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm",
-      "published": "2026-11-08T22:45:01+00:00"
     },
     {
       "category": "UFO & UAP",
