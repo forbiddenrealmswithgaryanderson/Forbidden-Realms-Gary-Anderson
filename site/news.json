@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-17T13:14:14.746751+00:00",
+  "updated": "2026-12-17T18:29:34.448442+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Hera closes in on worldlet in motion",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
+      "published": "2026-12-17T18:20:07+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "published": "2026-12-17T17:29:07+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
+      "published": "2026-12-17T17:20:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Northern Coalsack Nebula",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "published": "2026-12-17T17:13:58+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "published": "2026-12-17T16:52:46+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+      "published": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "New stellar model makes sense of an 'impossible' galaxy",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
+      "published": "2026-12-17T13:40:04+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
@@ -14,6 +63,13 @@
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
       "published": "2026-12-17T12:40:04+00:00"
+    },
+    {
+      "category": "Ancient Mysteries",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "source": "Archaeology News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "published": "2026-12-17T11:43:09+00:00"
     },
     {
       "category": "Space & Cosmos",
@@ -49,6 +105,13 @@
       "source": "NASA",
       "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
       "published": "2026-12-17T05:00:00+00:00"
+    },
+    {
+      "category": "Ancient Mysteries",
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "source": "Archaeology News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "published": "2026-12-17T02:04:31+00:00"
     },
     {
       "category": "Space & Cosmos",
@@ -94,6 +157,13 @@
     },
     {
       "category": "Space & Cosmos",
+      "title": "NASA's Hubble catches an exploding star",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
+      "published": "2026-12-16T21:00:07+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
       "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
       "source": "Latest from Space.com",
       "url": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold",
@@ -119,62 +189,6 @@
       "source": "Latest from Space.com",
       "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
       "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "published": "2026-12-16T18:53:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-      "published": "2026-12-16T18:25:37+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
-      "source": "News and Features - NASA's Jet Propulsion Laboratory",
-      "url": "https://www.jpl.nasa.gov/news/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing",
-      "published": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
-      "published": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "An unexpected radio signal from one of our nearest planet-hosting stars",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
-      "published": "2026-12-16T17:20:04+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Clearest evidence yet of Milky Way's last 'galactic firework'",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
-      "published": "2026-12-16T17:00:06+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "published": "2026-12-16T16:45:01+00:00"
     },
     {
       "category": "Ancient Mysteries",
@@ -406,20 +420,6 @@
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/11/261110042532.htm",
       "published": "2026-11-11T01:36:04+00:00"
-    },
-    {
-      "category": "Ancient Mysteries",
-      "title": "237-million-year-old fossils reveal a bizarre armored sea amphibian",
-      "source": "Archaeology News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261109205409.htm",
-      "published": "2026-11-11T00:59:32+00:00"
-    },
-    {
-      "category": "Ancient Mysteries",
-      "title": "Paleontologists discover “one-in-a-million” fossil with 450-million-year-old soft tissue",
-      "source": "Archaeology News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261105085201.htm",
-      "published": "2026-11-10T12:16:08+00:00"
     },
     {
       "category": "UFO & UAP",
