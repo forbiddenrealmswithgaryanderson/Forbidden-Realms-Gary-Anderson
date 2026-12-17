@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-17T18:29:34.448442+00:00",
+  "updated": "2026-12-17T22:50:27.550303+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "published": "2026-12-17T22:20:03+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "published": "2026-12-17T22:10:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "published": "2026-12-17T22:05:52+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+      "published": "2026-12-17T21:57:09+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "The Star of Bethlehem may not have been a real star",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-star-bethlehem-real.html",
+      "published": "2026-12-17T21:00:10+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+      "published": "2026-12-17T21:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+      "published": "2026-12-17T20:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Hera closes in on worldlet in motion",
@@ -140,55 +189,6 @@
       "source": "Latest from Space.com",
       "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
       "published": "2026-12-16T23:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Global experts publish roadmap to strengthen resilience against space weather",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-global-experts-publish-roadmap-resilience.html",
-      "published": "2026-12-16T22:10:06+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "published": "2026-12-16T21:08:26+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA's Hubble catches an exploding star",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
-      "published": "2026-12-16T21:00:07+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold",
-      "published": "2026-12-16T21:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
-      "published": "2026-12-16T20:59:15+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
-      "published": "2026-12-16T20:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-      "published": "2026-12-16T19:00:00+00:00"
     },
     {
       "category": "Ancient Mysteries",
