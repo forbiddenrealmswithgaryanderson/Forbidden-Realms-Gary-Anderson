@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-18T02:24:05.938518+00:00",
+  "updated": "2026-12-18T09:42:23.199278+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "published": "2026-12-18T06:12:30+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "published": "2026-12-18T05:05:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "A Gold View of the Blue Planet",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "published": "2026-12-18T05:01:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
@@ -161,27 +182,6 @@
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
       "published": "2026-12-17T11:43:09+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
-      "published": "2026-12-17T11:09:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
-      "published": "2026-12-17T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-      "published": "2026-12-17T06:38:48+00:00"
     },
     {
       "category": "Ancient Mysteries",
