@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T06:18:20.728549+00:00",
+  "updated": "2026-12-19T13:16:59.435582+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "published": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+      "published": "2026-12-19T11:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -161,20 +175,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
       "published": "2026-12-18T15:42:24+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "published": "2026-12-18T15:27:54+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "published": "2026-12-18T15:26:35+00:00"
     },
     {
       "category": "Ancient Mysteries",
