@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-19T00:33:59.320404+00:00",
+  "updated": "2026-12-19T06:18:20.728549+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "published": "2026-12-19T05:05:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "published": "2026-12-19T03:21:02+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Most small near-Earth asteroids are spinning wildly fast",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+      "published": "2026-12-19T03:00:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "published": "2026-12-18T23:22:21+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
@@ -147,34 +175,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
       "published": "2026-12-18T15:26:35+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "published": "2026-12-18T15:23:15+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-      "published": "2026-12-18T15:22:51+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-      "published": "2026-12-18T15:22:33+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
-      "published": "2026-12-18T15:22:12+00:00"
     },
     {
       "category": "Ancient Mysteries",
