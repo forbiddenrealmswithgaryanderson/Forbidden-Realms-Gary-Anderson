@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T21:10:16.974121+00:00",
+  "updated": "2026-12-19T00:33:59.320404+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+      "published": "2026-12-18T22:40:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+      "published": "2026-12-18T22:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
@@ -161,20 +175,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
       "published": "2026-12-18T15:22:12+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
-      "published": "2026-12-18T15:21:17+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
-      "published": "2026-12-18T15:20:37+00:00"
     },
     {
       "category": "Ancient Mysteries",
