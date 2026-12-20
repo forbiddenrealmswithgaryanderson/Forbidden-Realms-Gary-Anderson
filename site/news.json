@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T01:01:47.192668+00:00",
+  "updated": "2026-12-20T06:26:55.322345+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "published": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "published": "2026-12-20T05:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Gravitational wave discoveries reveal black hole mysteries",
@@ -161,20 +175,6 @@
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "url": "https://phys.org/news/2026-12-dune-space-worms-splash-future.html",
       "published": "2026-12-18T18:20:03+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan",
-      "published": "2026-12-18T18:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Space Station Festivities",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "published": "2026-12-18T17:10:13+00:00"
     },
     {
       "category": "Ancient Mysteries",
