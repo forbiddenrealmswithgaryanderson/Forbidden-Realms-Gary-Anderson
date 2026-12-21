@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T02:12:17.611522+00:00",
+  "updated": "2026-12-21T08:59:51.405693+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "published": "2026-12-21T05:05:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
@@ -182,13 +189,6 @@
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
       "published": "2026-12-18T22:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-      "published": "2026-12-18T22:00:00+00:00"
     },
     {
       "category": "Ancient Mysteries",
