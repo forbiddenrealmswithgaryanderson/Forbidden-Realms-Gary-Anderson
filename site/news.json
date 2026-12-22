@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-21T19:03:47.802762+00:00",
+  "updated": "2026-12-22T01:29:32.006388+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "published": "2026-12-21T23:43:48+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
+      "published": "2026-12-21T23:00:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "published": "2026-12-21T22:06:50+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+      "published": "2026-12-21T21:48:39+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "The early universe may have created its own time machines, according to a new theoretical model",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-early-universe-machines-theoretical.html",
+      "published": "2026-12-21T21:40:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "published": "2026-12-21T21:27:20+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+      "published": "2026-12-21T21:19:08+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "published": "2026-12-21T21:05:16+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html",
+      "published": "2026-12-21T20:50:02+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Hera asteroid mission versus boulders: What next?",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-hera-asteroid-mission-boulders.html",
+      "published": "2026-12-21T20:40:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Reprogrammable signal generators will let Galileo satellites create new navigation signals in orbit",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-reprogrammable-generators-galileo-satellites-orbit.html",
+      "published": "2026-12-21T20:30:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "published": "2026-12-21T20:28:21+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "published": "2026-12-21T20:25:40+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
+      "published": "2026-12-21T19:59:48+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "published": "2026-12-21T19:56:24+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "New radio survey reveals distant parts of the universe never seen before",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+      "published": "2026-12-21T19:20:01+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
@@ -65,76 +177,6 @@
       "published": "2026-12-21T14:00:00+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "Saturn's moon Titan: How its icy clouds could form complex organic molecules",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html",
-      "published": "2026-12-21T13:20:02+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Will 2027 be the year that the in-space economy finally takes off?",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off",
-      "published": "2026-12-21T13:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers discover pulsar system with unusually elongated orbit",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
-      "published": "2026-12-21T12:40:02+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Winter solstice 2026 marks the shortest day of the year in the Northern Hemisphere today",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/winter-solstice-2026-marks-the-shortest-day-of-the-year-in-the-northern-hemisphere-today",
-      "published": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
-      "published": "2026-12-21T09:14:58+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "published": "2026-12-21T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-      "published": "2026-12-20T21:29:41+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-      "published": "2026-12-20T20:30:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
-      "published": "2026-12-20T15:08:16+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
-      "published": "2026-12-20T14:00:00+00:00"
-    },
-    {
       "category": "UFO & UAP",
       "title": "More Secretive Than the Manhattan Project: The CIA–Navy Office at the Centre of Alleged Undersea UFO Recoveries",
       "source": "Liberation Times",
@@ -147,48 +189,6 @@
       "source": "Liberation Times",
       "url": "https://www.liberationtimes.com/home/more-secretive-than-the-manhattan-project-the-cianavy-office-at-the-centre-of-alleged-undersea-ufo-recoveries",
       "published": "2026-12-20T12:25:36+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Don't miss the Ursid meteor shower peak overnight tonight! Here's what to expect",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
-      "published": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
-      "published": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "published": "2026-12-20T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-      "published": "2026-12-20T05:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Gravitational wave discoveries reveal black hole mysteries",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
-      "published": "2026-12-19T22:00:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "First images from Roman telescope foretell bright future",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-      "published": "2026-12-19T20:00:02+00:00"
     },
     {
       "category": "Ancient Mysteries",
