@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-23T10:12:43.486626+00:00",
+  "updated": "2026-12-23T17:23:54.846896+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "published": "2026-12-23T17:00:09+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "How to watch the last supermoon of the year",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-supermoon-year.html",
+      "published": "2026-12-23T16:58:11+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+      "published": "2026-12-23T16:25:26+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "published": "2026-12-23T16:02:41+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+      "published": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+      "published": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Christmas in Low Earth Orbit",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "published": "2026-12-23T15:53:02+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026",
+      "published": "2026-12-23T15:32:14+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+      "published": "2026-12-23T15:20:05+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
+      "published": "2026-12-23T13:00:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Watch the biggest full moon of the year today with this free supermoon livestream",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream",
+      "published": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+      "published": "2026-12-23T11:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
+      "published": "2026-12-23T11:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
@@ -86,20 +177,6 @@
       "published": "2026-12-22T20:29:55+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "How farming waste and fungi could help build habitats in outer space",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html",
-      "published": "2026-12-22T20:20:08+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
-      "source": "News and Features - NASA's Jet Propulsion Laboratory",
-      "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-returns-science-data-to-earth-again",
-      "published": "2026-12-22T20:15:00+00:00"
-    },
-    {
       "category": "UFO & UAP",
       "title": "Exclusive: U.S. Military Helicopter Nearly Collided With Stationary Black Cylinder UAP, Army Files Reveal",
       "source": "Liberation Times",
@@ -112,83 +189,6 @@
       "source": "Liberation Times",
       "url": "https://www.liberationtimes.com/home/exclusive-us-military-helicopter-nearly-collided-with-stationary-black-cylinder-uap-army-files-reveal",
       "published": "2026-12-22T19:24:42+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
-      "published": "2026-12-22T19:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
-      "published": "2026-12-22T18:20:06+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026",
-      "published": "2026-12-22T18:16:43+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "New map of Lagoon Nebula solves decades-old cosmic mystery",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html",
-      "published": "2026-12-22T18:00:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA’s Roman Coronagraph Achieves Key Goal",
-      "source": "News and Features - NASA's Jet Propulsion Laboratory",
-      "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal",
-      "published": "2026-12-22T18:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Reverse shocks may explain soft X-rays from a supernova",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-reverse-soft-rays-supernova.html",
-      "published": "2026-12-22T17:20:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Why parasitic space aliens could be the real Grinches",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html",
-      "published": "2026-12-22T17:00:08+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday",
-      "published": "2026-12-22T16:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video",
-      "published": "2026-12-22T16:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "published": "2026-12-22T15:57:10+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
-      "published": "2026-12-22T15:40:03+00:00"
     },
     {
       "category": "UFO & UAP",
