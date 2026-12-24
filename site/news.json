@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-23T23:02:45.409895+00:00",
+  "updated": "2026-12-24T03:20:17.721819+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "published": "2026-12-23T22:42:08+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
@@ -168,13 +175,6 @@
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
       "published": "2026-12-22T21:50:03+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
-      "published": "2026-12-22T21:40:06+00:00"
     },
     {
       "category": "UFO & UAP",
