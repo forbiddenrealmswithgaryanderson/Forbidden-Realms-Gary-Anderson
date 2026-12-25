@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24T23:29:45.030451+00:00",
+  "updated": "2026-12-25T06:10:53.242383+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "published": "2026-12-25T05:05:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
@@ -168,13 +175,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "published": "2026-12-23T16:02:41+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-      "published": "2026-12-23T16:00:00+00:00"
     },
     {
       "category": "UFO & UAP",
