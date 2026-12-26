@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T00:05:22.600174+00:00",
+  "updated": "2026-12-26T05:59:58.646847+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "published": "2026-12-26T05:05:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
@@ -168,13 +175,6 @@
       "source": "NASA",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
       "published": "2026-12-24T10:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "published": "2026-12-24T05:05:00+00:00"
     },
     {
       "category": "UFO & UAP",
