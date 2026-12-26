@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T05:59:58.646847+00:00",
+  "updated": "2026-12-26T13:14:31.557037+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+      "published": "2026-12-26T11:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -168,13 +175,6 @@
       "source": "Latest from Space.com",
       "url": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
       "published": "2026-12-24T11:30:37+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "published": "2026-12-24T10:00:00+00:00"
     },
     {
       "category": "UFO & UAP",
