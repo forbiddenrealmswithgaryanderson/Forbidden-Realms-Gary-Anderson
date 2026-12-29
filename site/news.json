@@ -1,11 +1,74 @@
 {
-  "updated": "2026-12-29T11:08:33.420697+00:00",
+  "updated": "2026-12-29T18:53:49.408338+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA Builds SkyFall Mission’s Heat Shield",
+      "source": "News and Features - NASA's Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield",
+      "published": "2026-12-29T18:20:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "published": "2026-12-29T15:23:02+00:00"
+    },
+    {
+      "category": "Ancient Mysteries",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "source": "Archaeology News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "published": "2026-12-29T15:02:37+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+      "published": "2026-12-29T15:00:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+      "published": "2026-12-29T14:47:07+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
+      "published": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Alien rings could be brighter than their own planets",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+      "published": "2026-12-29T13:00:06+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+      "published": "2026-12-29T13:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "The top 10 astronomical discoveries of 2026",
       "source": "Latest from Space.com",
       "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "published": "2026-12-29T11:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
       "published": "2026-12-29T11:00:00+00:00"
     },
     {
@@ -121,20 +184,6 @@
       "published": "2026-12-28T11:00:00+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
-      "published": "2026-12-28T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "ISS astronauts partially repair cooling system during second spacewalk",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
-      "published": "2026-12-28T10:50:10+00:00"
-    },
-    {
       "category": "Ancient Mysteries",
       "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
       "source": "Archaeology News -- ScienceDaily",
@@ -142,53 +191,11 @@
       "published": "2026-12-28T09:53:23+00:00"
     },
     {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "published": "2026-12-28T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Counting Down to 2027: Four",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "published": "2026-12-28T05:01:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "published": "2026-12-27T16:30:24+00:00"
-    },
-    {
       "category": "Ancient Mysteries",
       "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
       "published": "2026-12-27T15:36:54+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Our 6 favorite astrophotos of 2026, captured by you",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-      "published": "2026-12-27T13:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-      "published": "2026-12-27T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-      "published": "2026-12-27T11:00:00+00:00"
     },
     {
       "category": "Ancient Mysteries",
@@ -436,13 +443,6 @@
       "published": "2026-11-17T11:32:44+00:00"
     },
     {
-      "category": "Ancient Mysteries",
-      "title": "Dinosaurs may have been eating seaweed 100 million years ago",
-      "source": "Archaeology News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261112230502.htm",
-      "published": "2026-11-15T03:00:54+00:00"
-    },
-    {
       "category": "Government Secrets",
       "title": "The Antarctic Ozone Hole Has Grown “Unusually Large,” NASA and NOAA Scientists Reveal",
       "source": "The Debrief",
@@ -665,13 +665,6 @@
       "source": "The Debrief",
       "url": "https://thedebrief.org/strange-signals-were-just-detected-coming-from-an-alien-world-and-they-reveal-something-astronomers-have-never-seen-before/",
       "published": "2026-10-04T15:05:00+00:00"
-    },
-    {
-      "category": "UFO & UAP",
-      "title": "Could Fungi Be the Missing Ingredient for Growing Food on Mars?",
-      "source": "The Debrief",
-      "url": "https://thedebrief.org/could-fungi-be-the-missing-ingredient-for-growing-food-on-mars/",
-      "published": "2026-09-30T12:17:42+00:00"
     },
     {
       "category": "Bigfoot & Sasquatch",
