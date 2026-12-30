@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-30T07:57:59.057354+00:00",
+  "updated": "2026-12-30T16:12:20.002274+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
+      "published": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+      "published": "2026-12-30T14:30:02+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Gravity shapes seafloor volcanoes on ocean worlds",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+      "published": "2026-12-30T14:20:01+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
+      "published": "2026-12-30T14:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Forming planet WISPIT 2b shows moderately eccentric orbit",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
+      "published": "2026-12-30T13:40:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
+      "published": "2026-12-30T13:40:02+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more",
+      "published": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "How life could survive Mars' harsh conditions",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+      "published": "2026-12-30T12:00:08+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+      "published": "2026-12-30T11:40:04+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "published": "2026-12-30T11:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
@@ -108,80 +178,10 @@
     },
     {
       "category": "Space & Cosmos",
-      "title": "The top 10 astronomical discoveries of 2026",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-      "published": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
       "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
       "source": "Latest from Space.com",
       "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
       "published": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-      "published": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "published": "2026-12-29T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Counting Down to 2027: Three",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "published": "2026-12-29T05:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "The Double Cluster in Perseus isn't a true binary after all",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
-      "published": "2026-12-28T22:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "published": "2026-12-28T20:58:44+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
-      "published": "2026-12-28T20:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "New study reveals masses of both stars in HD 70510",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
-      "published": "2026-12-28T19:40:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-      "published": "2026-12-28T18:00:06+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "published": "2026-12-28T15:25:51+00:00"
     },
     {
       "category": "Ancient Mysteries",
