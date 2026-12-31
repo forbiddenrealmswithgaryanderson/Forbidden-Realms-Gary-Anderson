@@ -1,12 +1,68 @@
 {
-  "updated": "2026-12-31T11:05:29.353689+00:00",
+  "updated": "2026-12-31T18:50:08.888666+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "published": "2026-12-31T17:00:05+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+      "published": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+      "published": "2026-12-31T15:52:16+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "published": "2026-12-31T15:38:20+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+      "published": "2026-12-31T15:07:30+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+      "published": "2026-12-31T13:00:00+00:00"
+    },
+    {
+      "category": "Space & Cosmos",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "published": "2026-12-31T12:20:01+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "Travel through cosmic time with the best astronomy images of 2026",
       "source": "Latest from Space.com",
       "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
       "published": "2026-12-31T11:00:00+00:00"
+    },
+    {
+      "category": "Ancient Mysteries",
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "source": "Archaeology News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "published": "2026-12-31T09:07:41+00:00"
     },
     {
       "category": "Space & Cosmos",
@@ -126,55 +182,6 @@
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
       "published": "2026-12-30T12:00:08+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
-      "published": "2026-12-30T11:40:04+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
-      "source": "Latest from Space.com",
-      "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
-      "published": "2026-12-30T11:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "published": "2026-12-30T05:05:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Counting Down to 2027: Two",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-      "published": "2026-12-30T05:00:00+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Astronomers just doubled the number of known transiting exocomet systems",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
-      "published": "2026-12-30T03:20:01+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "How white dwarf magnetism could power alien habitability",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
-      "published": "2026-12-30T01:20:02+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "published": "2026-12-29T21:05:59+00:00"
     },
     {
       "category": "Ancient Mysteries",
@@ -413,13 +420,6 @@
       "source": "Archaeology News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/11/261117033928.htm",
       "published": "2026-11-18T23:24:05+00:00"
-    },
-    {
-      "category": "Ancient Mysteries",
-      "title": "125,000 years ago, hippos roamed what is now the vast Arabian Desert",
-      "source": "Archaeology News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261115085537.htm",
-      "published": "2026-11-18T01:52:47+00:00"
     },
     {
       "category": "Government Secrets",
