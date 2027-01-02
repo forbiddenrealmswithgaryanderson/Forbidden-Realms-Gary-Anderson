@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-02T06:31:31.262116+00:00",
+  "updated": "2027-01-02T14:35:00.056747+00:00",
   "articles": [
+    {
+      "category": "Space & Cosmos",
+      "title": "The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch",
+      "source": "Latest from Space.com",
+      "url": "https://www.space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch",
+      "published": "2027-01-02T13:00:00+00:00"
+    },
     {
       "category": "Space & Cosmos",
       "title": "APOD: 2027 January 2 – Galaxies in Space",
@@ -24,16 +31,16 @@
     },
     {
       "category": "Space & Cosmos",
-      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
       "published": "2027-01-01T16:00:00+00:00"
     },
     {
       "category": "Space & Cosmos",
-      "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
       "source": "Latest from Space.com",
-      "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
       "published": "2027-01-01T16:00:00+00:00"
     },
     {
@@ -189,13 +196,6 @@
       "source": "Latest from Space.com",
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
       "published": "2026-12-30T16:44:32+00:00"
-    },
-    {
-      "category": "Space & Cosmos",
-      "title": "Snowy Chicago",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "published": "2026-12-30T16:33:12+00:00"
     },
     {
       "category": "Ancient Mysteries",
